@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="description" content="A small Flappy Bird game. Tap to flap through the pipes." />
+    <meta name="theme-color" content="#1e4d63" />
+    <title>Flappy Bird</title>
+  </head>
+  <body>
+    <main id="stage">
+      <canvas id="game" width="480" height="720" aria-label="Flappy Bird playfield"></canvas>
+      <p id="scoreboard" hidden>0</p>
+      <button id="mute" type="button" aria-pressed="false">Sound on</button>
+      <section id="overlay">
+        <div class="card">
+          <h1 id="title">Flappy Bird</h1>
+          <p id="blurb">Tap, click, or press space. Slip through the gaps.</p>
+          <p id="result" hidden></p>
+          <button id="play" type="button">Start flying</button>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
